@@ -35,5 +35,8 @@
 
 | Product | About |
 |---|---|
+| 🦷 **[DentaLingo](https://dentalingo-app.vercel.app)** | Dental English learning app for web and mobile, with an AI speaking coach. Next.js, Expo, Supabase |
 | 🌿 **[Góc Nhà Nhi Spa](https://gocnhanhi.com)** | Live website for a spa, with online booking and an admin panel. Next.js, Supabase, Cloudflare |
-| 🦷 **DentaLingo** *(in development)* | Dental English learning app for web and mobile. Next.js, Expo, Supabase |
+| 🧭 **CareFirst CRM** *(demo)* | CRM for sales, customer care and accounting, from quote to payment and renewal, with an AI assistant. Next.js, PostgreSQL, Expo |
+| 🩺 **Health check-up CRM** *(demo)* | Quotes, contracts and orders for company health check-ups, on web and mobile. Next.js, PostgreSQL, Expo |
+| 🏫 **Online classroom platform** *(demo)* | Scheduling, homework, reports and tuition in Vietnamese and Japanese. Next.js, Prisma, PostgreSQL |
